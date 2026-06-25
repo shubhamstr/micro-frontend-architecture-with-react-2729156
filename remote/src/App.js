@@ -6,7 +6,7 @@ function App() {
       <h1>Remote App</h1>
       <p>Remote app is running on port 3001!</p>
       <span style={{color: "red"}}>
-        This is a remote component that is being rendered in the host app.
+        This is a remote component that is being updated live.
       </span>
     </div>
   )
