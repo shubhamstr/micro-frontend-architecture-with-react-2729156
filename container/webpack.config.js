@@ -40,9 +40,9 @@ module.exports = {
     new ModuleFederationPlugin({
       name: "container",
       remotes: {
-        listing: "listing@https://cuddly-guacamole-x9p669qwj47c65v6-3001.app.github.dev/remoteEntry.js",
-        cart: "cart@https://cuddly-guacamole-x9p669qwj47c65v6-3002.app.github.dev/remoteEntry.js",
-        checkout: "checkout@https://cuddly-guacamole-x9p669qwj47c65v6-3003.app.github.dev/remoteEntry.js",
+        listing: "listing@https://ideal-space-eureka-rw7gw7wr7vx3579p-3001.app.github.dev/remoteEntry.js",
+        cart: "cart@https://ideal-space-eureka-rw7gw7wr7vx3579p-3002.app.github.dev/remoteEntry.js",
+        checkout: "checkout@https://ideal-space-eureka-rw7gw7wr7vx3579p-3003.app.github.dev/remoteEntry.js",
       },
       // shared: ["react", "react-dom", "react-router-dom"],
       shared: {
